@@ -41,7 +41,7 @@ RUN mkdir -p cmd/calbridge && cd web && pnpm run build
 # golangci-lint 2.15.0 specifically needs that exact patch, a constraint
 # this image is kept aligned with even though golangci-lint itself never
 # runs here.
-FROM golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS build
+FROM golang:1.27.5-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS build
 
 WORKDIR /src
 
